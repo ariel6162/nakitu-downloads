@@ -1,0 +1,10 @@
+{
+  "name": "NakiTube",
+  "package": "com.nakitube.android",
+  "versionName": "1.1.0",
+  "versionCode": 5,
+  "apkUrl": "https://github.com/ariel6162/nakitu-downloads/releases/download/v1.1.0/2-NakiTube-1.1.0.apk",
+  "sha256": "32e311997508cee5d9ea88daadc627176a462eb905ad60c654d1434182cf18dc",
+  "releaseNotes": "התחברות אופציונלית עם Google/YouTube: פיד אישי, מנויים, היסטוריה, סרטונים שאהבת, צפייה מאוחר יותר ופלייליסטים.",
+  "releasePage": "https://github.com/ariel6162/nakitu-downloads/releases/tag/v1.1.0"
+}
